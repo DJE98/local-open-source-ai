@@ -26,6 +26,10 @@ Additionally, if you have content suggestions or requests, feel free to open an 
 
 Thank you for helping improve the book!
 
+## Collaboration
+
+If you have question regarding local open-source ai, feel free to join the [matrix server](https://matrix.to/#/#local-open-source-ai:matrix.org)
+
 ## License
 
 The project is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). More information are [here](https://github.com/DJE98/local-open-source-ai/blob/main/LICENSE)
