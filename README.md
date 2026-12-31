@@ -25,3 +25,7 @@ If you find any errors in the book, I welcome your help in fixing them! To contr
 Additionally, if you have content suggestions or requests, feel free to open an issue. While I can't promise that all suggestions will be added, I appreciate the feedback.
 
 Thank you for helping improve the book!
+
+## License
+
+The project is licensed under [CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.en). More information are [here](https://github.com/DJE98/local-open-source-ai/blob/main/LICENSE)
