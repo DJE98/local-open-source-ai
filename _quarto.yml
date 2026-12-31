@@ -1,0 +1,17 @@
+project:
+  type: book
+  output-dir: _book
+
+book:
+  title: "Local Open Source AI"
+  author: "Dennis Eisermann"
+  output-file: local-open-source-ai
+  repo-url: https://github.com/DJE98/local-open-source-ai
+  downloads: [pdf]
+  chapters:
+    - index.qmd
+
+format:
+  html:
+    theme: cosmo
+  typst: default
