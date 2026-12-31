@@ -1,4 +1,4 @@
-# Local Open Source AI
+# Local Open Source AI Book
 
 [Read online](https://dje98.github.io/local-open-source-ai/) ·
 [Download the PDF](https://dje98.github.io/local-open-source-ai/local-open-source-ai.pdf)
