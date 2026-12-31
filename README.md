@@ -3,6 +3,10 @@
 [Read online](https://dje98.github.io/local-open-source-ai/) ·
 [Download the PDF](https://dje98.github.io/local-open-source-ai/local-open-source-ai.pdf)
 
+## Summary
+
+Artificial intelligence changes our society more than ever before. Large Language Models (LLMs), for example, can translate entire books in seconds and enable access to new knowledge without the need to learn another language. Commercial companies control these essential technologies and use them to increase their own profit. Topics like democratic participation, privacy, and environmental conditions do not play a critical role in their plans. However, there is hope. The open-source community develops new locally runnable tools, which can compete with the big tech companies. This book has the goal of explaining why we need open source in the area of AI more than ever before and which practical tools for end users currently exist. This book is a collaborative project under CC BY-SA 4.0.
+
 ## Build locally
 
 Install [Quarto](https://quarto.org/docs/get-started/) (CI uses 1.9.37).
